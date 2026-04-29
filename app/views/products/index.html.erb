@@ -7,6 +7,9 @@
             <div>
                 <%= link_to product.name, product_path(product.id) %>
             </div>
+            <div>
+                <%= link_to "New product", new_product_path id authenticated? %>
+            </div>
         </div>
     <% end %>
 </div>
